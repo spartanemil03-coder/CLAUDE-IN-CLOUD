@@ -22,7 +22,7 @@ Trabajos de actuaría y finanzas hechos con Claude Code. Cada tema vive en su pr
 
 Precios de AC, ALSEA, AMXB, BIMBOA, CEMEXCPO, GFNORTEO, TLEVISACPO y WALMEX (oct 2025 a oct 2026), matriz de covarianzas, frontera eficiente con fórmulas o con Solver (solo largos) y Cetes 6.50% como tasa libre de riesgo. [Ver carpeta](modelo-markowitz/).
 
-### Reto Actinver 2026
+### Reto Actinver 2026 (cerrado)
 
 - **Datos:** Excel con las 145 acciones del simulador, actualizado con precios de Yahoo Finance, precios objetivo de analistas y fechas de reporte. También se revisaron los 56 ETFs y los 25 fondos de la plataforma.
 - **Pronóstico:** cada acción combina su sensibilidad al mercado, el potencial según analistas y su momento, menos el costo de operar. Se probaron portafolios de 5 a 12 emisoras.

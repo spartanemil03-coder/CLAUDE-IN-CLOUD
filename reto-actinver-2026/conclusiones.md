@@ -1,5 +1,15 @@
 # Conclusiones: Reto Actinver 2026
 
+**Proyecto cerrado.** El reto terminó el 13 de noviembre de 2026 y no quedan operaciones pendientes.
+
+## Conclusión
+
+El portafolio perdió 27.5% y quedó en el lugar 1,117 de 1,118. Se armó para ganar, no para cuidar el dinero: como el premio por rendimiento era solo para los tres primeros, 91% se puso en Micron e Intel, las dos acciones con las que el modelo veía más posibilidades de subir mucho. Las dos cayeron. Intel perdió 28.6% en un día por su reporte y una semana después se desplomó todo el sector de semiconductores.
+
+El modelo había avisado que una pérdida así era posible, con cerca de 5% de probabilidad. Por eso el problema no fue solo mala suerte: fue haber aceptado ese riesgo sin límite de pérdida y sin repartir el dinero entre sectores. Las opciones más tranquilas que se descartaron habrían terminado mucho mejor: el portafolio balanceado casi en cero y la idea original en -9.3%.
+
+Queda un aprendizaje útil para cuando el dinero sea de verdad: tener cinco acciones no es diversificar si casi todo depende de lo mismo, y conviene decidir cuánto se está dispuesto a perder antes de comprar, no después.
+
 Resultado del portafolio comprado el 8 de octubre y conservado sin cambios hasta el cierre del reto, el 13 de noviembre de 2026.
 
 ## Resultado
