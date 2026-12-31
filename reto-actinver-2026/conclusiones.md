@@ -1,6 +1,6 @@
-# Conclusiones: Reto Actinver 2026
+# Mi primer portafolio: conclusiones del Reto Actinver 2026
 
-**Proyecto cerrado.** El reto terminó el 13 de noviembre de 2026 y no quedan operaciones pendientes.
+**Proyecto cerrado.** El reto terminó el 13 de noviembre de 2026 y no quedan operaciones pendientes. Se conserva como precedente para los portafolios que sigan.
 
 ## Conclusión
 

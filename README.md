@@ -8,7 +8,7 @@ Trabajos de actuaría y finanzas hechos con Claude Code. Cada tema vive en su pr
 |---|---|---|---|
 | Tablas de mortalidad | [`tablas-de-mortalidad/`](tablas-de-mortalidad/) | Cuatro trabajos de mortalidad de México y un ejemplo de clase, con fórmulas vivas en Excel, gráficos e informes en Word | 6 al 15 oct 2026 |
 | Modelo de Markowitz | [`modelo-markowitz/`](modelo-markowitz/) | Portafolio de media-varianza con 8 acciones mexicanas, frontera eficiente y Sharpe en la plantilla del profesor | 7 oct 2026 |
-| Reto Actinver 2026 | [`reto-actinver-2026/`](reto-actinver-2026/) | Análisis de las 145 acciones del simulador, pronóstico, elección del portafolio, operación en la plataforma y conclusiones | 8 oct al 13 nov 2026 |
+| Reto Actinver 2026: mi primer portafolio (cerrado) | [`reto-actinver-2026/`](reto-actinver-2026/) | Análisis de las 145 acciones del simulador, pronóstico, elección del portafolio, operación en la plataforma y conclusiones | 8 oct al 13 nov 2026 |
 
 ### Tablas de mortalidad
 
@@ -22,7 +22,7 @@ Trabajos de actuaría y finanzas hechos con Claude Code. Cada tema vive en su pr
 
 Precios de AC, ALSEA, AMXB, BIMBOA, CEMEXCPO, GFNORTEO, TLEVISACPO y WALMEX (oct 2025 a oct 2026), matriz de covarianzas, frontera eficiente con fórmulas o con Solver (solo largos) y Cetes 6.50% como tasa libre de riesgo. [Ver carpeta](modelo-markowitz/).
 
-### Reto Actinver 2026 (cerrado)
+### Reto Actinver 2026: mi primer portafolio (cerrado)
 
 - **Datos:** Excel con las 145 acciones del simulador, actualizado con precios de Yahoo Finance, precios objetivo de analistas y fechas de reporte. También se revisaron los 56 ETFs y los 25 fondos de la plataforma.
 - **Pronóstico:** cada acción combina su sensibilidad al mercado, el potencial según analistas y su momento, menos el costo de operar. Se probaron portafolios de 5 a 12 emisoras.
