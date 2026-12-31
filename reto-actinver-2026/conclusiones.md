@@ -4,7 +4,11 @@ Resultado del portafolio comprado el 8 de octubre y conservado sin cambios hasta
 
 ## Resultado
 
-**Valuación final estimada: ~$726,000 (-27.4%, unos -$274,000).** Se calcula con cierres de Yahoo Finance (`scripts/05_resultado_final.py`). La cifra y la posición oficiales no están registradas aquí. La última captura de la plataforma es del 9 de noviembre: $697,343.73 (-30.27%), lugar 1,117. El estimado difiere menos de 1% de las capturas del 16 de octubre, 19 de octubre y 9 de noviembre.
+**Resultado en el ranking de la plataforma: -$275,058.41 (-27.5%), lugar 1,117 de los 1,118 de la lista.** Equivale a una valuación de $724,941.59.
+
+El dato viene de una captura del 17 de noviembre, cuando el ranking ya no se movía con el mercado. Coincide con el estimado propio al cierre del 13 de noviembre: $725,979 (`scripts/05_resultado_final.py`), una diferencia de ~$1,000. Ese mismo día la sección "Tu inversión" mostraba $658,198.36 (-34.18%), porque siguió valuándose después del cierre del reto; no es el resultado.
+
+**Los tres primeros lugares ganaron $160,787, $159,062 y $153,912** (+16.1%, +15.9% y +15.4%). El décimo ganó $105,999 (+10.6%).
 
 | Emisora | Precio, 8 oct a 13 nov | Resultado en pesos |
 |---|---|---|
@@ -34,7 +38,7 @@ Las dos alternativas descartadas salieron mucho mejor. Es un solo resultado y no
 
 1. **Se optimizó un solo objetivo.** Se buscó la probabilidad de superar +20%, y con ese criterio el modelo siempre prefiere lo más volátil. El pronóstico casi no influía: sin él ganaba el mismo portafolio.
 2. **No era diversificación.** Había 5 emisoras, pero 91% estaba en dos acciones del mismo sector. Las otras tres solo cumplían la regla.
-3. **"Probabilidad de top 3" estaba mal nombrada.** Era la probabilidad de superar +20%, umbral tomado de una sola nota de prensa sobre otra edición. La probabilidad real de quedar entre los 3 primeros de más de 1,100 participantes no se calculó.
+3. **"Probabilidad de top 3" estaba mal nombrada.** Era la probabilidad de superar +20%, umbral tomado de una sola nota de prensa sobre otra edición. El umbral resultó equivocado: el tercer lugar entró con +15.4% y ninguno de los tres llegó a +20%. La probabilidad real de quedar entre los 3 primeros de más de 1,100 participantes no se calculó.
 4. **Las señales nunca se probaron con datos pasados.** El potencial según analistas, el momento y el valor IC = 0.05 fueron supuestos. MU llegaba de subir ~366% en 12 meses, y eso contó a favor.
 5. **No hubo regla de salida.** La propuesta decía no mover nada. Se mencionó fijar un límite de pérdida, pero no se definió ninguno.
 6. **Se mantuvo INTC en su reporte.** Ya se había calculado que cayó en 9 de sus últimos 15 reportes, con un movimiento promedio de ~10%. Aun así se conservó ~40% del portafolio en ella.
@@ -48,8 +52,8 @@ Las dos alternativas descartadas salieron mucho mejor. Es un solo resultado y no
 ## Track del Inversionista
 
 - **Semanas 1 y 2:** operaciones hechas (acciones y fondo ACTIGOB). La evaluación de la semana 2 se contestó.
-- **Semanas 3 a 5 (ETF, acción y operación libre):** no hay registro, y todo indica que no se hicieron. El poder de compra fue exactamente $32,724.93 del 15 de octubre al 9 de noviembre; cualquier compra lo habría bajado.
-- **Semana 6 y resultado del premio por avance:** sin información.
+- **Semanas 3 a 5 (ETF, acción y operación libre):** no hay registro, y todo indica que no se hicieron. El poder de compra fue exactamente $32,724.93 en todas las capturas del 15 de octubre al 17 de noviembre; cualquier compra lo habría bajado.
+- **Semana 6 y resultado del premio por avance:** sin información. Si faltaron operaciones, el track quedó incompleto y no compite por los 48 premios, según las bases.
 
 ## Para la próxima vez
 

@@ -25,7 +25,7 @@ Precios de AC, ALSEA, AMXB, BIMBOA, CEMEXCPO, GFNORTEO, TLEVISACPO y WALMEX (oct
 - **Datos:** Excel con las 145 acciones del simulador, actualizado con precios de Yahoo Finance, precios objetivo de analistas y fechas de reporte. También se revisaron los 56 ETFs y los 25 fondos de la plataforma.
 - **Pronóstico:** cada acción combina su sensibilidad al mercado, el potencial según analistas y su momento, menos el costo de operar. Se probaron portafolios de 5 a 12 emisoras.
 - **Portafolio elegido (8 oct 2026):** MU 50%, INTC 41%, PINFRA 3%, GFNORTE 3%, BOLSA 3%. Es el de mayor probabilidad de superar +20% (el nivel del top 3 en una edición pasada) y no mejora al incluir ETFs.
-- **Resultado:** ~-27% al 13 de noviembre (estimado, ~$726,000). MU e INTC, 91% del portafolio, cayeron 25% y 44%, mientras el IPC subió 9.6%.
+- **Resultado:** -27.5% (-$275,058), lugar 1,117 de 1,118. El tercer lugar ganó +15.4%. MU e INTC, 91% del portafolio, cayeron 25% y 44%, mientras el IPC subió 9.6%.
 - **Lección principal:** 5 emisoras no diversifican si casi todo está en un solo sector. Análisis completo en [`conclusiones.md`](reto-actinver-2026/conclusiones.md).
 - Detalle en [`propuesta.md`](reto-actinver-2026/propuesta.md), [`bases_resumen.md`](reto-actinver-2026/bases_resumen.md) y [`operaciones.md`](reto-actinver-2026/operaciones.md).
 

@@ -22,7 +22,7 @@ Al cierre de la captura (12:13 h): valuación $998,105.04, inversiones $932,460.
 | 4 | 27 al 31 oct | 1 acción, por ejemplo 1 de BOLSA A (no comprar más MU) | Sin registro* |
 | 5 | 3 al 7 nov | Cualquier operación mínima | Sin registro* |
 
-\* El poder de compra no cambió entre el 15 de octubre y el 9 de noviembre, así que probablemente no se hicieron.
+\* El poder de compra no cambió entre el 15 de octubre y el 17 de noviembre, así que probablemente no se hicieron.
 
 ## Capturas de la plataforma
 
@@ -34,5 +34,6 @@ Al cierre de la captura (12:13 h): valuación $998,105.04, inversiones $932,460.
 | 16 oct | $885,190.13 | -11.48% | 1,113 |
 | 19 oct | $901,292.93 | -9.87% | 1,114 |
 | 9 nov | $697,343.73 | -30.27% | 1,117 |
+| **Ranking final** (captura del 17 nov) | **$724,941.59** | **-27.51%** | **1,117** |
 
 No hubo más compras ni ventas de acciones registradas. Resultado y análisis en [`conclusiones.md`](conclusiones.md).

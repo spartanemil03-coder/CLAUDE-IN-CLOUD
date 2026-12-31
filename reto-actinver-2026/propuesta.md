@@ -1,6 +1,6 @@
 # Propuesta de portafolio: Reto Actinver 2026
 
-> Documento del 8 de octubre de 2026, conservado como se escribió. Terminó en ~-27%: ver [`conclusiones.md`](conclusiones.md). Donde dice "prob. de top 3" debe leerse "prob. de superar +20%".
+> Documento del 8 de octubre de 2026, conservado como se escribió. Terminó en -27.5%: ver [`conclusiones.md`](conclusiones.md). Donde dice "prob. de top 3" debe leerse "prob. de superar +20%".
 
 Datos: Yahoo Finance al 8 de octubre de 2026 (~11:10 h CDMX) para precios, historial, precios objetivo de analistas y fechas de reporte; monitor de la plataforma para precio de compra/venta y profundidad. Hipotético. No es una recomendación de inversión.
 
