@@ -8,7 +8,7 @@ Trabajos de actuaría y finanzas hechos con Claude Code. Cada tema vive en su pr
 |---|---|---|---|
 | Tablas de mortalidad | [`tablas-de-mortalidad/`](tablas-de-mortalidad/) | Tres tablas de mortalidad de México con fórmulas vivas en Excel, gráficos e informes en Word | 6 al 8 oct 2026 |
 | Modelo de Markowitz | [`modelo-markowitz/`](modelo-markowitz/) | Portafolio de media-varianza con 8 acciones mexicanas, frontera eficiente y Sharpe en la plantilla del profesor | 7 oct 2026 |
-| Reto Actinver 2026 | [`reto-actinver-2026/`](reto-actinver-2026/) | Análisis de las 145 acciones del simulador, pronóstico, elección del portafolio y operación en la plataforma | 8 oct 2026 |
+| Reto Actinver 2026 | [`reto-actinver-2026/`](reto-actinver-2026/) | Análisis de las 145 acciones del simulador, pronóstico, elección del portafolio, operación en la plataforma y conclusiones | 8 oct al 13 nov 2026 |
 
 ### Tablas de mortalidad
 
@@ -25,7 +25,8 @@ Precios de AC, ALSEA, AMXB, BIMBOA, CEMEXCPO, GFNORTEO, TLEVISACPO y WALMEX (oct
 - **Datos:** Excel con las 145 acciones del simulador, actualizado con precios de Yahoo Finance, precios objetivo de analistas y fechas de reporte. También se revisaron los 56 ETFs y los 25 fondos de la plataforma.
 - **Pronóstico:** cada acción combina su sensibilidad al mercado, el potencial según analistas y su momento, menos el costo de operar. Se probaron portafolios de 5 a 12 emisoras.
 - **Portafolio elegido (8 oct 2026):** MU 50%, INTC 41%, PINFRA 3%, GFNORTE 3%, BOLSA 3%. Es el de mayor probabilidad de superar +20% (el nivel del top 3 en una edición pasada) y no mejora al incluir ETFs.
-- **Pendiente:** compras mínimas del Track del Inversionista (fondo, ETF, acción y una operación, del 13 de octubre al 7 de noviembre).
+- **Resultado:** ~-27% al 13 de noviembre (estimado, ~$726,000). MU e INTC, 91% del portafolio, cayeron 25% y 44%, mientras el IPC subió 9.6%.
+- **Lección principal:** 5 emisoras no diversifican si casi todo está en un solo sector. Análisis completo en [`conclusiones.md`](reto-actinver-2026/conclusiones.md).
 - Detalle en [`propuesta.md`](reto-actinver-2026/propuesta.md), [`bases_resumen.md`](reto-actinver-2026/bases_resumen.md) y [`operaciones.md`](reto-actinver-2026/operaciones.md).
 
 ## Estructura
