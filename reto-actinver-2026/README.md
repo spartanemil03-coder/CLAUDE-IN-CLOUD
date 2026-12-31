@@ -1,6 +1,6 @@
-# Reto Actinver 2026
+# Mi primer portafolio: Reto Actinver 2026
 
-> **Proyecto cerrado.** Resultado final: -27.5%, lugar 1,117 de 1,118. La conclusión está en [`conclusiones.md`](conclusiones.md).
+> **Proyecto cerrado.** Resultado final: -27.5%, lugar 1,117 de 1,118. La conclusión está en [`conclusiones.md`](conclusiones.md). Esta carpeta se conserva como precedente: un portafolio nuevo va en su propia carpeta y puede partir de las lecciones de este.
 
 Trabajo del Reto Actinver (5 de octubre al 13 de noviembre de 2026). Es independiente de los demás proyectos del repositorio (ver el README principal).
 
