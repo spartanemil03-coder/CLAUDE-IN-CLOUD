@@ -1,5 +1,7 @@
 # Reto Actinver 2026
 
+> **Proyecto cerrado.** Resultado final: -27.5%, lugar 1,117 de 1,118. La conclusión está en [`conclusiones.md`](conclusiones.md).
+
 Trabajo del Reto Actinver (5 de octubre al 13 de noviembre de 2026). Es independiente de los demás proyectos del repositorio (ver el README principal).
 
 - `datos/Reto_Actinver_145_acciones.xlsx`: libro original con las 145 acciones del monitor (foto del 2026-10-08). Sin modificar.
